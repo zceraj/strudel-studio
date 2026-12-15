@@ -1,0 +1,277 @@
+/* Shared, measured theme tokens. Instrument colors encode family, never the only state. */
+:root {
+  --bg: #f5f2fa;
+  --surface: #ffffff;
+  --surface-2: #eee8f7;
+  --fg: #292034;
+  --muted: #655b74;
+  --line: #ddd3e8;
+  --cell-line: #887a99;
+  --accent: #7043b5;
+  --accent-soft: #eee5fb;
+  --on-accent: #ffffff;
+  --nav: #ffffff;
+  --nav-fg: #292034;
+  --code-bg: #211a2b;
+  --code-fg: #f5f1fa;
+  --code-muted: #c2b8d2;
+  --code-hl: #3b2d4d;
+  --code-line: #766287;
+  --cell: #ffffff;
+  --cell-alt: #f2edf8;
+  --key-white: #f5f1fa;
+  --key-white-fg: #292034;
+  --key-black: #221b2b;
+  --key-black-fg: #ffffff;
+  --danger: #b52d3d;
+  --on-danger: #ffffff;
+  --solo: #e9b90f;
+  --drums: #845300;
+  --keys: #14693f;
+  --mallets: #00616c;
+  --strings: #a13a25;
+  --winds: #2857ad;
+  --synths: #88268f;
+  --on-type: #ffffff;
+  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font-body);
+  --font-mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+  font: 14px/1.5 var(--font-body);
+  color: var(--fg);
+  background: var(--bg);
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: #15131c;
+  --surface: #211d2b;
+  --surface-2: #2b2637;
+  --fg: #f5f1fa;
+  --muted: #b4adc6;
+  --line: #4d435d;
+  --cell-line: #897d9b;
+  --accent: #b69afa;
+  --accent-soft: #342a48;
+  --on-accent: #21182f;
+  --nav: #1c1824;
+  --nav-fg: #f5f1fa;
+  --code-bg: #19151f;
+  --code-fg: #f5f1fa;
+  --code-muted: #b9b0c9;
+  --code-hl: #342841;
+  --code-line: #766a87;
+  --cell: #302a3c;
+  --cell-alt: #382f45;
+  --key-black: #17131e;
+  --key-black-fg: #ffffff;
+  --danger: #ff9ba6;
+  --on-danger: #25131c;
+  --drums: #ffc46b;
+  --keys: #8de3b1;
+  --mallets: #7de0dc;
+  --strings: #ff9d8c;
+  --winds: #92b9ff;
+  --synths: #e49af2;
+  --on-type: #201a26;
+  --solo: #ffd373;
+  color-scheme: dark;
+}
+.type-drums {
+  --type: var(--drums);
+}
+.cat-keys {
+  --type: var(--keys);
+}
+.cat-mallets {
+  --type: var(--mallets);
+}
+.cat-strings {
+  --type: var(--strings);
+}
+.cat-winds {
+  --type: var(--winds);
+}
+.cat-synths {
+  --type: var(--synths);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  accent-color: var(--accent);
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+input,
+select {
+  min-width: 0;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  font-family: var(--font-display);
+}
+h2 {
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+}
+h3 {
+  font-size: 1rem;
+}
+.ui-icon {
+  display: inline-block;
+  width: 19px;
+  height: 19px;
+  flex: none;
+  vertical-align: middle;
+}
+.panel {
+  min-width: 0;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.label,
+.eyebrow {
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.hint {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 6px 11px;
+  border: 1px solid var(--cell-line);
+  border-radius: 8px;
+  background: var(--surface);
+  font-size: 0.8rem;
+  font-weight: 550;
+}
+.btn:hover:not(:disabled) {
+  background: var(--surface-2);
+  border-color: var(--accent);
+}
+.btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+.btn.danger {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: var(--on-danger);
+}
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: 5px;
+  min-width: 30px;
+  min-height: 30px;
+  border-radius: 7px;
+}
+.icon-btn:hover {
+  background: var(--surface-2);
+  color: var(--fg);
+}
+select {
+  max-width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--cell-line);
+  border-radius: 7px;
+  background: var(--surface);
+  font-size: 0.8rem;
+}
+button,
+input,
+select,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (forced-colors: active) {
+  .cell.on,
+  [aria-pressed='true'] {
+    outline: 2px solid Highlight;
+  }
+  .cell.playing {
+    outline: 3px solid CanvasText;
+  }
+}
+
+/* Thin, themed scrollbars retain native scrolling and contrast in both themes. */
+:root {
+  --scroll-thumb: #887a99;
+  --scroll-track: #f5f2fa;
+  --code-toggle: #b69afa;
+  --on-code-toggle: #21182f;
+}
+:root[data-theme='dark'] {
+  --scroll-thumb: #897d9b;
+  --scroll-track: #211d2b;
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border: 1px solid var(--scroll-track);
+  border-radius: 8px;
+}
+@media (forced-colors: active) {
+  * {
+    scrollbar-color: auto;
+  }
+}

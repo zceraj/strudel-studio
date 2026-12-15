@@ -1,0 +1,201 @@
+.song-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+}
+.song-head {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+}
+.song-name {
+  font-size: 1.13rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  min-width: 0;
+}
+.song-name button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: text;
+  font: inherit;
+  color: var(--fg);
+  text-align: left;
+}
+.song-name button:hover {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 5px;
+}
+input.song-name {
+  width: min(100%, 240px);
+  background: var(--surface-2);
+  border: 1px solid var(--accent);
+  border-radius: 5px;
+  padding: 2px 5px;
+}
+.song-length {
+  color: var(--muted);
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+.song-row {
+  display: flex;
+  align-items: stretch;
+  gap: 7px;
+}
+.song-lane {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  gap: 5px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  overflow-x: auto;
+}
+.song-lane li {
+  position: relative;
+  flex-basis: 0;
+  min-width: 86px;
+}
+.song-lane button {
+  height: 46px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1px;
+  width: 100%;
+  padding: 5px 11px;
+  border: 1px solid var(--cell-line);
+  border-radius: 8px;
+  background: var(--surface-2);
+  text-align: left;
+}
+.song-lane button b {
+  font-size: 0.78rem;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.song-lane button small {
+  color: var(--muted);
+  font-size: 0.65rem;
+}
+.song-lane button[aria-pressed='true'] {
+  border: 2px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 4px 10px;
+}
+.song-lane button[aria-pressed='true'] b {
+  color: var(--accent);
+}
+.song-lane button.playing {
+  box-shadow: inset 0 -3px 0 var(--accent);
+}
+.song-playhead {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 2px;
+  background: var(--fg);
+  pointer-events: none;
+}
+.song-add-wrap {
+  position: relative;
+  flex: none;
+  width: 42px;
+}
+.song-add-wrap::after {
+  position: absolute;
+  inset: 0;
+  content: '+';
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  pointer-events: none;
+  color: var(--accent);
+}
+.song-add {
+  width: 100%;
+  height: 46px;
+  padding: 0;
+  appearance: none;
+  background: var(--surface);
+  border: 1px dashed var(--cell-line);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+.section-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px 12px;
+  font-size: 0.72rem;
+}
+.section-tools select {
+  font-size: 0.72rem;
+  padding: 4px 6px;
+}
+.section-name {
+  max-width: 130px;
+  font-weight: 600;
+}
+.section-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-left: auto;
+}
+.section-actions .btn {
+  font-size: 0.68rem;
+  padding: 3px 7px;
+  min-height: 28px;
+}
+.section-actions .btn[aria-pressed='true'] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+.loop-icon {
+  margin-right: 3px;
+}
+.section-explainer {
+  color: var(--muted);
+  font-size: 0.69rem;
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+.section-explainer summary {
+  cursor: pointer;
+  width: fit-content;
+}
+.section-explainer p {
+  padding-top: 6px;
+  max-width: 90ch;
+  line-height: 1.6;
+}
+
+/* The lane scrolls sideways only; playhead and focus stay inside its vertical bounds. */
+.song-lane {
+  overflow-y: hidden;
+  padding: 4px;
+  margin: -4px 0;
+  align-items: flex-start;
+}
+.song-lane button:focus-visible {
+  outline-offset: -4px;
+  outline-color: var(--fg);
+}
+.song-playhead {
+  top: 0;
+  bottom: 0;
+}
+.song-add-wrap {
+  align-self: center;
+  height: 46px;
+}

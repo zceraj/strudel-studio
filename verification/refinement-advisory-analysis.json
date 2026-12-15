@@ -1,0 +1,189 @@
+[
+  {
+    "name": "vitest",
+    "severity": "moderate",
+    "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+    "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+    "range": ">=2.1.0 <4.1.11",
+    "dependency": "vitest",
+    "cachedAt": "2026-12-07T16:17:29.185Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/vitest",
+        "version": "3.2.7",
+        "dev": true,
+        "direct": true
+      }
+    ]
+  },
+  {
+    "name": "cross-spawn",
+    "severity": "high",
+    "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+    "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+    "range": ">=7.0.4 <7.1.0",
+    "dependency": "cross-spawn",
+    "cachedAt": "2026-12-07T16:17:28.892Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/cross-spawn",
+        "version": "7.0.6",
+        "dev": true,
+        "direct": false
+      }
+    ]
+  },
+  {
+    "name": "@vitest/mocker",
+    "severity": "moderate",
+    "title": "Vitest: Code injection via unauthenticated manual mock registration",
+    "url": "https://github.com/advisories/GHSA-qxg6-89mg-rqv8",
+    "range": ">=2.1.0-beta.7 <4.1.12",
+    "dependency": "@vitest/mocker",
+    "cachedAt": "2026-12-07T16:17:28.923Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/@vitest/mocker",
+        "version": "3.2.7",
+        "dev": true,
+        "direct": false
+      }
+    ]
+  },
+  {
+    "name": "@vitest/mocker",
+    "severity": "moderate",
+    "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+    "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+    "range": ">=2.1.0 <4.1.11",
+    "dependency": "@vitest/mocker",
+    "cachedAt": "2026-12-07T16:17:28.922Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/@vitest/mocker",
+        "version": "3.2.7",
+        "dev": true,
+        "direct": false
+      }
+    ]
+  },
+  {
+    "name": "vitest",
+    "severity": "critical",
+    "title": "Depends on vulnerable versions of tinypool",
+    "url": null,
+    "range": "0.0.95 - 4.0.0-beta.19",
+    "dependency": "tinypool",
+    "cachedAt": "2026-12-07T16:17:30.286Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/vitest",
+        "version": "3.2.7",
+        "dev": true,
+        "direct": true
+      }
+    ]
+  },
+  {
+    "name": "vitest",
+    "severity": "moderate",
+    "title": "Depends on vulnerable versions of @vitest/mocker",
+    "url": null,
+    "range": "2.1.0-beta.1 - 4.1.10",
+    "dependency": "@vitest/mocker",
+    "cachedAt": "2026-12-07T16:17:30.159Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/vitest",
+        "version": "3.2.7",
+        "dev": true,
+        "direct": true
+      }
+    ]
+  },
+  {
+    "name": "tinypool",
+    "severity": "critical",
+    "title": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+    "url": "https://github.com/advisories/GHSA-85c8-ppgw-ccpr",
+    "range": "<2.1.2",
+    "dependency": "tinypool",
+    "cachedAt": "2026-10-22T22:54:19.595Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/tinypool",
+        "version": "1.1.1",
+        "dev": true,
+        "direct": false
+      }
+    ]
+  },
+  {
+    "name": "tinypool",
+    "severity": "critical",
+    "title": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+    "url": "https://github.com/advisories/GHSA-5gmw-xhrv-c9v3",
+    "range": "<=2.1.0",
+    "dependency": "tinypool",
+    "cachedAt": "2026-10-22T22:54:19.594Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/tinypool",
+        "version": "1.1.1",
+        "dev": true,
+        "direct": false
+      }
+    ]
+  },
+  {
+    "name": "minimatch",
+    "severity": "low",
+    "title": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+    "url": "https://github.com/advisories/GHSA-3924-r96c-gp9w",
+    "range": ">=11.0.6 <=11.0.9",
+    "dependency": "minimatch",
+    "cachedAt": "2026-12-08T17:06:40.267Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch",
+        "version": "11.0.9",
+        "dev": true,
+        "direct": false
+      }
+    ]
+  },
+  {
+    "name": "cross-spawn",
+    "severity": "critical",
+    "title": "cross-spawn: Command injection on Windows when spawning batch files",
+    "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+    "range": ">=7.0.0 <7.1.0",
+    "dependency": "cross-spawn",
+    "cachedAt": "2026-12-07T16:17:28.892Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/cross-spawn",
+        "version": "7.0.6",
+        "dev": true,
+        "direct": false
+      }
+    ]
+  },
+  {
+    "name": "cross-spawn",
+    "severity": "high",
+    "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+    "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+    "range": ">=7.0.0 <7.1.1",
+    "dependency": "cross-spawn",
+    "cachedAt": "2026-12-07T16:17:28.891Z",
+    "matchingInstalled": [
+      {
+        "path": "node_modules/cross-spawn",
+        "version": "7.0.6",
+        "dev": true,
+        "direct": false
+      }
+    ]
+  }
+]

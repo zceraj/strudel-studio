@@ -1,0 +1,23 @@
+{
+  "unchanged": [
+    "src/model/catalog.ts",
+    "src/model/codegen.ts",
+    "src/model/drumKits.ts",
+    "src/model/examples.ts",
+    "src/model/ids.ts",
+    "src/model/index.ts",
+    "src/model/persistence.ts",
+    "src/model/project.ts",
+    "src/model/song.ts",
+    "src/model/trackActions.ts",
+    "src/model/types.ts",
+    "src/controller/download.ts",
+    "src/controller/helpPreferences.ts",
+    "src/controller/preview.ts",
+    "src/controller/strudelEngine.ts",
+    "src/controller/usePlayback.ts",
+    "src/controller/useProject.ts"
+  ],
+  "changed": [],
+  "lockfileUnchanged": true
+}

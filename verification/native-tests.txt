@@ -1,0 +1,40 @@
+
+> strudel-sous@0.1.0 test:pure
+> node --import ./scripts/native-register.mjs --test tests/native/composition.test.mjs tests/native/contrast.test.mjs tests/native/engine.test.mjs
+
+(node:56704) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Γ£ö F4/F6/D3: fresh projects and tracks have independent, collision-resistant ids (6.8128ms)
+Γ£ö F6: external drag data cannot create unsupported instruments (0.3538ms)
+Γ£ö F9/C4: missing kit sounds are omitted without deleting their patterns (0.3588ms)
+Γ£ö F22/D3: duplication deep-copies patterns and every section part (0.4335ms)
+Γ£ö F22: track order changes code order and deletion cleans section references (1.8944ms)
+Γ£ö F12: empty and all-muted projects produce silence; solo has precedence (0.4921ms)
+Γ£ö D1/D2/F21: versioned JSON round-trip preserves all music and generated code (2.6283ms)
+Γ£ö F14/C5: successful draft save restores; quota failure retains last saved bytes (2.3773ms)
+Γ£ö C5: corrupt storage reads never overwrite existing bytes (0.1673ms)
+Γ£ö N1: malformed, unsupported and oversized composition files are rejected (2.4189ms)
+Γ£ö N1: import rejects missing references, duplicate ids and mismatched step lengths (0.6688ms)
+Γ£ö N1: unknown executable-looking properties are discarded, never evaluated (0.1695ms)
+Γ£ö N2: arrangements and section-loop playheads stay within their musical bounds (0.2093ms)
+Γ£ö F8/F10/C4: held notes, chord styles and synth effects produce different expressions (0.3293ms)
+Γ£ö C4: every catalog option generates JavaScript syntax (not a Strudel or audio test) (4.0003ms)
+Γ£ö D4/F13: highlighted code lines concatenate to the exact playback program (0.3065ms)
+Γ£ö I9: documented text and essential cell tokens meet contrast in light (1.5761ms)
+Γ£ö I9: documented text and essential cell tokens meet contrast in dark (0.4021ms)
+(node:41372) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Γ£ö N3: Stop while loading prevents late evaluation and unlock starts synchronously (36.1201ms)
+Γ£ö N3: failed initialization can be retried without a second AudioContext (3.5266ms)
+Γ£ö N3: the latest request wins while an earlier evaluation is in progress (5.4602ms)
+Γ£ö N3: reported evaluation errors reject even when Strudel resolves the promise (3.2383ms)
+Γ£ö N3: Stop invalidates previews waiting on initialization (2.401ms)
+Γ£ö N3: preview failures are observable and reuse the unlocked context (2.5596ms)
+Γä╣ tests 24
+Γä╣ suites 0
+Γä╣ pass 24
+Γä╣ fail 0
+Γä╣ cancelled 0
+Γä╣ skipped 0
+Γä╣ todo 0
+Γä╣ duration_ms 165.6169

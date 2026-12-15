@@ -1,0 +1,37 @@
+
+> strudel-sous@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 C:/Users/mateo/OneDrive/Documents/ChatGPT/GUI Design/implementation/strudel-sous-main
+
+ Γ£ô tests/model/song.test.ts (15 tests) 16ms
+ Γ£ô tests/model/codegen.test.ts (116 tests) 139ms
+ Γ£ô tests/model/persistence.test.ts (5 tests) 11ms
+ Γ£ô tests/model/project.test.ts (16 tests) 26ms
+ Γ£ô tests/components/FinalFeatures.test.tsx (9 tests) 2362ms
+   Γ£ô F22/N4: rename, duplicate, reorder, delete, undo and redo preserve the composition  823ms
+ Γ£ô tests/components/App.test.tsx (46 tests) 11441ms
+   Γ£ô Notes view: keyboard > playing a key previews it; with Record on it is written into the pattern  457ms
+   Γ£ô F10: changing parameters updates the value and the code > track volume and synth FM  330ms
+   Γ£ô I5: the playhead follows Strudel > highlights the current step while playing  364ms
+   Γ£ô I5: the playhead follows Strudel > the track area has a bar ruler as long as the section, and one playhead line through every track  475ms
+   Γ£ô F12: mute and solo > Mute removes only that track from the code  307ms
+   Γ£ô F12: mute and solo > Solo plays only the soloed track  334ms
+   Γ£ô F12: mute and solo > Mute and Solo on the same track turn each other off  483ms
+   Γ£ô Clear workspace > asks first, then removes every track (Cancel keeps them)  484ms
+   Γ£ô loop length and bar tabs > a longer drum loop repeats the beat, and each bar can then be edited on its own  388ms
+   Γ£ô loop length and bar tabs > asks before a shorter loop deletes bars  590ms
+   Γ£ô loop length and bar tabs > a piano switched to Notes can use all 4 bars of its loop  396ms
+   Γ£ô sections and the song > adds sections and chooses which tracks play in each  659ms
+   Γ£ô sections and the song > the song can be renamed by double-clicking its name  665ms
+   Γ£ô sections and the song > a section can have a custom name typed in, from the bottom of the name list  775ms
+   Γ£ô sections and the song > new tracks join the selected section, and a section can loop on its own  378ms
+   Γ£ô sections and the song > shows the playhead in the section that is playing  357ms
+   Γ£ô sections and the song > Clear workspace goes back to one empty section  300ms
+
+ Test Files  6 passed (6)
+      Tests  207 passed (207)
+   Start at  11:19:46
+   Duration  15.38s (transform 465ms, setup 2.13s, collect 2.36s, tests 13.99s, environment 12.23s, prepare 1.42s)
+

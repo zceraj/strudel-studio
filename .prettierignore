@@ -1,0 +1,11 @@
+dist
+coverage
+node_modules
+package-lock.json
+test-results
+playwright-report
+
+# Personal/design notes, not formatted
+Thinking.md
+
+dist-subpath

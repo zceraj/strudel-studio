@@ -1,0 +1,52 @@
+{
+  ".grid-scroll": {
+    "clientWidth": 748,
+    "scrollWidth": 749,
+    "clientHeight": 218,
+    "scrollHeight": 218,
+    "width": 747.609375,
+    "height": 218.265625,
+    "overflowX": "auto",
+    "overflowY": "auto"
+  },
+  ".grid": {
+    "clientWidth": 740,
+    "scrollWidth": 745,
+    "clientHeight": 207,
+    "scrollHeight": 207,
+    "width": 739.609375,
+    "height": 207.265625,
+    "overflowX": "visible",
+    "overflowY": "visible"
+  },
+  ".song-lane": {
+    "clientWidth": 697,
+    "scrollWidth": 697,
+    "clientHeight": 46,
+    "scrollHeight": 46,
+    "width": 696.609375,
+    "height": 46,
+    "overflowX": "auto",
+    "overflowY": "auto"
+  },
+  ".song-row": {
+    "clientWidth": 746,
+    "scrollWidth": 746,
+    "clientHeight": 46,
+    "scrollHeight": 46,
+    "width": 745.609375,
+    "height": 46,
+    "overflowX": "visible",
+    "overflowY": "visible"
+  },
+  ".track-tools button": {
+    "clientWidth": 28,
+    "scrollWidth": 28,
+    "clientHeight": 32,
+    "scrollHeight": 32,
+    "width": 30,
+    "height": 34,
+    "overflowX": "visible",
+    "overflowY": "visible"
+  }
+}

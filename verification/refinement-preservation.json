@@ -1,0 +1,31 @@
+{
+  "comparison": "supplied archive source vs final source",
+  "all_model_modules_identical": true,
+  "package_and_lock_identical": true,
+  "checks": {
+    "src/model/catalog.ts": true,
+    "src/model/codegen.ts": true,
+    "src/model/drumKits.ts": true,
+    "src/model/examples.ts": true,
+    "src/model/ids.ts": true,
+    "src/model/index.ts": true,
+    "src/model/persistence.ts": true,
+    "src/model/project.ts": true,
+    "src/model/song.ts": true,
+    "src/model/trackActions.ts": true,
+    "src/model/types.ts": true,
+    "src/controller/useProject.ts": true,
+    "src/controller/preview.ts": true,
+    "src/controller/download.ts": true,
+    "src/components/InstrumentEditor.tsx": true,
+    "src/components/ChordTimeline.tsx": true,
+    "src/components/NotesView.tsx": true,
+    "src/components/Editor.tsx": true,
+    "src/components/EditorParts.tsx": true,
+    "package.json": true,
+    "package-lock.json": true,
+    ".github/workflows/ci.yml": true
+  },
+  "authorized_playback_changes": ["src/controller/usePlayback.ts", "src/controller/strudelEngine.ts"],
+  "new_transport_helpers": ["src/controller/transport.ts", "src/controller/seekPattern.ts"]
+}

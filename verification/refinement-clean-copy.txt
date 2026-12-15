@@ -1,0 +1,7 @@
+{
+  "source": "C:\\Users\\mateo\\OneDrive\\Documents\\ChatGPT\\GUI Design\\refinement\\strudel-sous",
+  "target": "C:\\Users\\mateo\\OneDrive\\Documents\\ChatGPT\\GUI Design\\refinement\\clean-final-20261208",
+  "files": 190,
+  "dependenciesCopied": false,
+  "generatedBuildsCopied": false
+}

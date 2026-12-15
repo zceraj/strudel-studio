@@ -1,0 +1,168 @@
+.notes-view {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* Piano roll: keyboard labels on the left, black-key rows shaded. */
+.roll .grid-row {
+  grid-template-columns: 54px minmax(0, 1fr);
+  gap: 0.4rem;
+}
+.roll .grid {
+  gap: 1px;
+}
+.roll .cells {
+  touch-action: none;
+  user-select: none;
+}
+.roll .cell {
+  height: 22px;
+  min-height: 22px;
+  border-radius: 2px;
+}
+.roll .cell.tail {
+  box-shadow: -4px 0 0 var(--type);
+}
+.roll .cell.tail.beat-start {
+  box-shadow: -9px 0 0 var(--type);
+}
+.roll .cell.cursor:not(.on) {
+  background: color-mix(in srgb, var(--accent) 18%, var(--cell));
+}
+.key-label {
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 6px;
+  font-size: 0.7rem;
+  border: 1px solid var(--cell-line);
+  border-radius: 2px 0 0 2px;
+  background: var(--cell);
+  font-variant-numeric: tabular-nums;
+}
+.roll .black .key-label {
+  background: var(--key-black);
+  color: var(--key-black-fg);
+  border-color: var(--key-black);
+}
+.roll .black .cell:not(.on) {
+  background: var(--cell-alt);
+}
+.roll .root .key-label {
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 var(--type);
+}
+.roll .ruler button {
+  border: none;
+  background: none;
+  padding: 0;
+  height: 16px;
+  border-radius: 3px;
+  font-size: 0.68rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.roll .ruler button.cursor {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.roll .ruler button.playing {
+  color: var(--fg);
+  font-weight: 700;
+}
+
+/* Record bar + keyboard */
+.kb-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  font-size: 0.86rem;
+}
+.rec[aria-pressed='true'] {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: var(--on-danger);
+}
+.kb-scroll {
+  overflow-x: auto;
+}
+.kb {
+  position: relative;
+  display: flex;
+  height: 120px;
+  min-width: 520px;
+  user-select: none;
+}
+.wk,
+.bk {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 2px;
+  padding: 0 0 6px;
+}
+.wk {
+  flex: 1;
+  border: 1px solid var(--cell-line);
+  border-radius: 0 0 6px 6px;
+  background: var(--key-white);
+  font-size: 0.68rem;
+  color: var(--key-white-fg);
+}
+.bk {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  height: 62%;
+  border: 1px solid var(--key-black);
+  border-radius: 0 0 4px 4px;
+  background: var(--key-black);
+  color: var(--key-black-fg);
+  font-size: 0.6rem;
+}
+.wk kbd,
+.bk kbd {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+}
+/* Dot on the keys that are in the scale. */
+.wk.in-scale::before,
+.bk.in-scale::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--type);
+  margin-bottom: 2px;
+}
+.wk.down {
+  background: color-mix(in srgb, var(--type) 40%, var(--key-white));
+}
+.bk.down {
+  background: var(--type);
+}
+
+.pitch {
+  font-weight: 650;
+  letter-spacing: 0.015em;
+}
+.mouse-key {
+  font-size: 0.58rem;
+  opacity: 0.8;
+}
+.kb kbd {
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 0 4px;
+  line-height: 1.4;
+}
+.bk .pitch {
+  font-size: 0.58rem;
+}
+.bk.down {
+  color: var(--on-type);
+}

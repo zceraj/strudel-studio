@@ -1,0 +1,279 @@
+/* Shared surfaces and interaction details; individual musical layouts live with their components. */
+.action-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.composition-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.save-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.save-status .ui-icon {
+  width: 13px;
+  height: 13px;
+}
+.action-menu {
+  position: relative;
+}
+.compact .menu-trigger {
+  width: 30px;
+  padding: 3px;
+  border-color: transparent;
+  background: transparent;
+}
+.menu-trigger > .ui-icon:last-child {
+  width: 13px;
+  height: 13px;
+}
+.compact .menu-trigger > .ui-icon {
+  width: 20px;
+  height: 20px;
+}
+.menu-popup {
+  position: fixed;
+  z-index: 80;
+  width: min(300px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  border: 1px solid var(--cell-line);
+  border-radius: 12px;
+  padding: 6px;
+  background: var(--surface);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.26);
+}
+.menu-popup button {
+  display: flex;
+  gap: 11px;
+  width: 100%;
+  text-align: left;
+  align-items: center;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  padding: 10px 9px;
+  font-size: 0.83rem;
+}
+.menu-popup button:hover:not(:disabled),
+.menu-popup button:focus-visible {
+  background: var(--surface-2);
+}
+.menu-popup small {
+  display: block;
+  font-size: 0.69rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.menu-caption {
+  display: block;
+  padding: 7px 9px;
+  color: var(--muted);
+  text-transform: uppercase;
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+}
+.menu-popup hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 5px;
+}
+.menu-note {
+  font-size: 0.68rem;
+  color: var(--muted);
+  margin: 8px;
+  line-height: 1.5;
+}
+.danger-text {
+  color: var(--danger);
+}
+.action-notice,
+.composition-actions > .file-error {
+  position: fixed;
+  z-index: 85;
+  right: 20px;
+  bottom: 20px;
+  max-width: min(440px, calc(100vw - 40px));
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--cell-line);
+  border-radius: 12px;
+  padding: 13px 16px;
+  background: var(--surface);
+  box-shadow: 0 8px 28px #0003;
+  font-size: 0.8rem;
+}
+.action-notice button {
+  border: 0;
+  background: transparent;
+  padding: 3px;
+}
+.file-error {
+  color: var(--danger);
+}
+.help-guide {
+  display: flex;
+  gap: 12px;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--line));
+  border-radius: 12px;
+  background: var(--accent-soft);
+  padding: 12px 14px;
+}
+.guide-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  color: var(--accent);
+}
+.guide-copy {
+  flex: 1;
+  min-width: 0;
+}
+.guide-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.guide-title .icon-btn {
+  min-height: 24px;
+  padding: 0;
+}
+.guide-title .eyebrow {
+  font-size: 0.63rem;
+  letter-spacing: 0.055em;
+}
+.help-guide h2 {
+  font-size: 0.96rem;
+  margin-bottom: 4px;
+}
+.help-guide p {
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+.guide-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-top: 8px;
+}
+.guide-controls .btn {
+  font-size: 0.72rem;
+  min-height: 29px;
+  padding: 3px 9px;
+}
+.guide-nav {
+  margin-left: auto;
+  display: flex;
+  gap: 5px;
+}
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgb(12 8 20 / 0.72);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+.confirm-dialog {
+  width: min(100%, 480px);
+  padding: 24px;
+  box-shadow: 0 20px 80px #0005;
+}
+.confirm-dialog h2 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+.confirm-dialog p {
+  line-height: 1.7;
+  font-size: 0.9rem;
+}
+.confirm-dialog .action-row {
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 150;
+  padding: 10px;
+  background: var(--surface);
+  color: var(--fg);
+}
+.skip-link:focus {
+  top: 8px;
+}
+@media (max-width: 1100px) {
+  .save-status span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .save-status {
+    max-width: 18px;
+  }
+  .save-button {
+    padding: 5px 8px;
+    font-size: 0.72rem;
+  }
+  .help-guide {
+    padding: 10px;
+    gap: 5px;
+  }
+}
+
+.help-guide,
+.editor {
+  scroll-margin-top: 150px;
+}
+
+/* GUI-R11: a readable, centered 44px track disclosure target. */
+.compact .menu-trigger {
+  width: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 9px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line));
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  color: var(--fg);
+}
+.compact .menu-trigger > .ui-icon {
+  width: 26px;
+  height: 26px;
+  stroke-width: 3;
+}
+.compact .menu-trigger:hover {
+  background: color-mix(in srgb, var(--accent) 22%, var(--surface));
+  border-color: var(--accent);
+}
+.compact .menu-trigger[aria-expanded='true'],
+.compact .menu-trigger:active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}

@@ -1,0 +1,19 @@
+
+> strudel-sous@0.1.0 build
+> tsc && vite build --outDir dist-subpath
+
+vite v6.4.6 building for production...
+transforming...
+Γ£ô 82 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-subpath/index.html                   0.54 kB Γöé gzip:   0.33 kB
+dist-subpath/assets/index-ASP7C-5p.css   43.50 kB Γöé gzip:   9.53 kB
+dist-subpath/assets/index-BhjwP6Ev.js   240.19 kB Γöé gzip:  79.07 kB
+dist-subpath/assets/dist-CHvGeaau.js    659.47 kB Γöé gzip: 218.09 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+Γ£ô built in 1.93s

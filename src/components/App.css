@@ -1,0 +1,45 @@
+.app {
+  min-height: 100vh;
+}
+.studio-chrome {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: 0 4px 18px rgb(0 0 0 / 0.08);
+}
+.app-main {
+  display: grid;
+  grid-template-columns: 218px minmax(0, 1fr) auto;
+  grid-template-areas: 'palette center code';
+  align-items: start;
+  gap: 16px;
+  padding: 20px;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+.app-center {
+  grid-area: center;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+@media (min-width: 761px) and (max-width: 1200px) {
+  .app-main {
+    position: relative;
+    grid-template-columns: 190px minmax(0, 1fr) auto;
+    padding: 16px;
+    gap: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .app-main {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'palette' 'center' 'code';
+    padding: 12px;
+    gap: 12px;
+  }
+  .app-center {
+    gap: 12px;
+  }
+}

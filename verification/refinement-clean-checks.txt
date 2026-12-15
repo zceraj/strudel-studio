@@ -1,0 +1,115 @@
+
+> strudel-sous@0.1.0 lint
+> eslint .
+
+
+> strudel-sous@0.1.0 typecheck
+> tsc --noEmit
+
+
+> strudel-sous@0.1.0 test:pure
+> node --import ./scripts/native-register.mjs --test tests/native/composition.test.mjs tests/native/contrast.test.mjs tests/native/engine.test.mjs
+
+(node:34848) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Γ£ö F4/F6/D3: fresh projects and tracks have independent, collision-resistant ids (8.1458ms)
+Γ£ö F6: external drag data cannot create unsupported instruments (0.4533ms)
+Γ£ö F9/C4: missing kit sounds are omitted without deleting their patterns (0.5498ms)
+Γ£ö F22/D3: duplication deep-copies patterns and every section part (0.6349ms)
+Γ£ö F22: track order changes code order and deletion cleans section references (2.7876ms)
+Γ£ö F12: empty and all-muted projects produce silence; solo has precedence (0.5079ms)
+Γ£ö D1/D2/F21: versioned JSON round-trip preserves all music and generated code (3.0698ms)
+Γ£ö F14/C5: successful draft save restores; quota failure retains last saved bytes (3.0379ms)
+Γ£ö C5: corrupt storage reads never overwrite existing bytes (0.291ms)
+Γ£ö N1: malformed, unsupported and oversized composition files are rejected (3.5737ms)
+Γ£ö N1: import rejects missing references, duplicate ids and mismatched step lengths (1.1569ms)
+Γ£ö N1: unknown executable-looking properties are discarded, never evaluated (0.2789ms)
+Γ£ö N2: arrangements and section-loop playheads stay within their musical bounds (0.3468ms)
+Γ£ö F8/F10/C4: held notes, chord styles and synth effects produce different expressions (0.5283ms)
+Γ£ö C4: every catalog option generates JavaScript syntax (not a Strudel or audio test) (5.7504ms)
+Γ£ö D4/F13: highlighted code lines concatenate to the exact playback program (0.4541ms)
+Γ£ö I9: documented text and essential cell tokens meet contrast in light (1.6117ms)
+Γ£ö I9: documented text and essential cell tokens meet contrast in dark (0.3783ms)
+(node:28420) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Γ£ö N3: Stop while loading prevents late evaluation and unlock starts synchronously (46.6482ms)
+Γ£ö N3: failed initialization can be retried without a second AudioContext (4.9882ms)
+Γ£ö N3: the latest request wins while an earlier evaluation is in progress (7.028ms)
+Γ£ö N3: reported evaluation errors reject even when Strudel resolves the promise (4.2432ms)
+Γ£ö N3: Stop invalidates previews waiting on initialization (4.2225ms)
+Γ£ö N3: preview failures are observable and reuse the unlocked context (5.0096ms)
+Γ£ö GUI-R14: seek shifts the evaluated pattern and reports offset plus the real scheduler clock (4.0225ms)
+Γ£ö GUI-R14: rapid seeks serialize evaluations; only the final request starts audio (6.8942ms)
+Γ£ö GUI-R14: Stop during an asynchronous scheduler start cancels the late clock and graph (4.058ms)
+Γ£ö GUI-R14: invalid seek positions are rejected before audio is unlocked (3.3529ms)
+Γ£ö GUI-R14: playhead compensates the installed scheduler lookahead and clamps pre-roll (4.2252ms)
+Γä╣ tests 29
+Γä╣ suites 0
+Γä╣ pass 29
+Γä╣ fail 0
+Γä╣ cancelled 0
+Γä╣ skipped 0
+Γä╣ todo 0
+Γä╣ duration_ms 234.265
+
+> strudel-sous@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 C:/Users/mateo/OneDrive/Documents/ChatGPT/GUI Design/refinement/clean-final-20261208
+
+ Γ£ô tests/model/persistence.test.ts (5 tests) 11ms
+ Γ£ô tests/model/project.test.ts (16 tests) 34ms
+ Γ£ô tests/model/song.test.ts (15 tests) 21ms
+ Γ£ô tests/model/transport.test.ts (5 tests) 13ms
+ Γ£ô tests/model/codegen.test.ts (116 tests) 176ms
+ Γ£ô tests/components/Redesign.test.tsx (8 tests) 2499ms
+   Γ£ô GUI1: search reveals collapsed sounds, handles no results and can be cleared  792ms
+   Γ£ô GUI3: contextual beat guidance points to the real Kick cells and removes highlights when dismissed  696ms
+ Γ£ô tests/components/FinalFeatures.test.tsx (9 tests) 3975ms
+   Γ£ô F5: first-visit guide is dismissible, remembered and reopenable  351ms
+   Γ£ô F22/N4: rename, duplicate, reorder, delete, undo and redo preserve the composition  1754ms
+   Γ£ô F14/F16: saves the draft and restores its model after remounting  444ms
+   Γ£ô F9: replacing a drum row changes its sample expression and keeps the rhythm  417ms
+ Γ£ô tests/components/Refinement.test.tsx (7 tests) 4625ms
+   Γ£ô GUI-R03/R04: sound and variation headings explain sample selection without changing rhythm  856ms
+   Γ£ô GUI-R05: single, multiple and unavailable drum samples have distinct controls  348ms
+   Γ£ô GUI-R09: Clear belongs to the transport and keeps cancel, focus, Undo and name/tempo safeguards  806ms
+   Γ£ô GUI-R10: count follows duplicate, deletion, import, clear and history without a separate counter  1163ms
+   Γ£ô GUI-R11: visible options affordance keeps named actions for drums and pitched tracks  1145ms
+ Γ£ô tests/components/Transport.test.tsx (9 tests) 4641ms
+   Γ£ô GUI-R14: choosing a position before Play starts at that bar without touching data or history  520ms
+   Γ£ô GUI-R14: rapid active scrubbing coalesces; Stop cancels a pending seek and resumes from the cursor  962ms
+   Γ£ô GUI-R15: Tracks follow each playing occurrence; switching off freezes the view without reevaluation  899ms
+   Γ£ô GUI-R15: selecting a section during playback pauses following, while seek remains independent  380ms
+   Γ£ô GUI-R14/R15: section-loop seeking stays local when inspecting another section; exiting resets transport  762ms
+   Γ£ô GUI-R14: Stop retains the absolute musical phase after a full song pass, while the timeline wraps  512ms
+ Γ£ô tests/components/App.test.tsx (46 tests) 15541ms
+   Γ£ô F4: a new project starts empty > a new track has nothing filled in  495ms
+   Γ£ô F6: adding an instrument creates a track > clicking a tile adds the track at the bottom and selects it  336ms
+   Γ£ô Notes view: keyboard > playing a key previews it; with Record on it is written into the pattern  776ms
+   Γ£ô Notes view: keyboard > computer keys play notes (musical typing)  326ms
+   Γ£ô F10: changing parameters updates the value and the code > track volume and synth FM  530ms
+   Γ£ô I5: the playhead follows Strudel > highlights the current step while playing  471ms
+   Γ£ô I5: the playhead follows Strudel > the track area has a bar ruler as long as the section, and one playhead line through every track  609ms
+   Γ£ô F12: mute and solo > Mute removes only that track from the code  465ms
+   Γ£ô F12: mute and solo > Solo plays only the soloed track  375ms
+   Γ£ô F12: mute and solo > Mute and Solo on the same track turn each other off  637ms
+   Γ£ô F22: deleting a track > removes it from the list and the code  343ms
+   Γ£ô Clear workspace > asks first, then removes every track (Cancel keeps them)  634ms
+   Γ£ô I3 / I4: the selected track is highlighted and its editor shown, in its category colour > moves the highlight and editor to the clicked track  334ms
+   Γ£ô loop length and bar tabs > a longer drum loop repeats the beat, and each bar can then be edited on its own  509ms
+   Γ£ô loop length and bar tabs > asks before a shorter loop deletes bars  717ms
+   Γ£ô loop length and bar tabs > a piano switched to Notes can use all 4 bars of its loop  528ms
+   Γ£ô sections and the song > adds sections and chooses which tracks play in each  839ms
+   Γ£ô sections and the song > the song can be renamed by double-clicking its name  732ms
+   Γ£ô sections and the song > a section can have a custom name typed in, from the bottom of the name list  847ms
+   Γ£ô sections and the song > new tracks join the selected section, and a section can loop on its own  503ms
+   Γ£ô sections and the song > shows the playhead in the section that is playing  454ms
+   Γ£ô sections and the song > Clear workspace goes back to one empty section  428ms
+
+ Test Files  10 passed (10)
+      Tests  236 passed (236)
+   Start at  13:41:38
+   Duration  21.92s (transform 1.20s, setup 5.83s, collect 9.36s, tests 31.54s, environment 35.53s, prepare 4.11s)
+

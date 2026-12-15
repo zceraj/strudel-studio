@@ -1,0 +1,18 @@
+
+> strudel-sous@0.1.0 test
+> vitest run tests/components/Transport.test.tsx
+
+
+ RUN  v3.2.7 C:/Users/mateo/OneDrive/Documents/ChatGPT/GUI Design/refinement/strudel-sous
+
+ Γ£ô tests/components/Transport.test.tsx (7 tests) 3212ms
+   Γ£ô GUI-R14: rapid active scrubbing coalesces; Stop cancels a pending seek and resumes from the cursor  835ms
+   Γ£ô GUI-R15: Tracks follow each playing occurrence; switching off freezes the view without reevaluation  673ms
+   Γ£ô GUI-R15: selecting a section during playback pauses following, while seek remains independent  342ms
+   Γ£ô GUI-R14/R15: section-loop seeking stays local when inspecting another section; exiting resets transport  737ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  13:19:35
+   Duration  6.12s (transform 376ms, setup 230ms, collect 985ms, tests 3.21s, environment 1.09s, prepare 222ms)
+

@@ -1,0 +1,25 @@
+strudel-sous@0.1.0 C:\Users\mateo\OneDrive\Documents\ChatGPT\GUI Design\redesign\strudel-sous
+Γö£ΓöÇΓöÇ @eslint/js@9.39.5
+Γö£ΓöÇΓöÇ @playwright/test@1.65.1
+Γö£ΓöÇΓöÇ @strudel/web@1.3.0
+Γö£ΓöÇΓöÇ @testing-library/jest-dom@6.9.1
+Γö£ΓöÇΓöÇ @testing-library/react@16.3.3
+Γö£ΓöÇΓöÇ @testing-library/user-event@14.6.13
+Γö£ΓöÇΓöÇ @types/node@26.6.6
+Γö£ΓöÇΓöÇ @types/react-dom@18.3.7
+Γö£ΓöÇΓöÇ @types/react@18.3.31
+Γö£ΓöÇΓöÇ @vitejs/plugin-react@4.7.0
+Γö£ΓöÇΓöÇ eslint-config-prettier@10.1.8
+Γö£ΓöÇΓöÇ eslint-plugin-react-hooks@7.1.1
+Γö£ΓöÇΓöÇ eslint-plugin-react-refresh@0.5.8
+Γö£ΓöÇΓöÇ eslint@9.39.5
+Γö£ΓöÇΓöÇ globals@17.14.0
+Γö£ΓöÇΓöÇ jsdom@26.1.0
+Γö£ΓöÇΓöÇ prettier@3.10.1
+Γö£ΓöÇΓöÇ react-dom@18.3.1
+Γö£ΓöÇΓöÇ react@18.3.1
+Γö£ΓöÇΓöÇ typescript-eslint@8.73.0
+Γö£ΓöÇΓöÇ typescript@5.9.3
+Γö£ΓöÇΓöÇ vite@6.4.6
+ΓööΓöÇΓöÇ vitest@3.2.7
+

@@ -1,0 +1,83 @@
+Final source-only directory; lockfile cache install, then build, unit and native suites.
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 343 packages in 7s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> strudel-sous@0.1.0 build
+> tsc && vite build
+
+vite v6.4.6 building for production...
+transforming...
+Γ£ô 78 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.51 kB Γöé gzip:   0.32 kB
+dist/assets/index-D0duaWl1.css   34.73 kB Γöé gzip:   8.04 kB
+dist/assets/index-CBohVFZ2.js   230.81 kB Γöé gzip:  76.04 kB
+dist/assets/dist-CHvGeaau.js    659.47 kB Γöé gzip: 218.09 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+Γ£ô built in 1.27s
+
+> strudel-sous@0.1.0 test
+> vitest run --reporter=dot
+
+
+ RUN  v3.2.7 C:/Users/mateo/OneDrive/Documents/ChatGPT/GUI Design/redesign/clean-final-20261208
+
+┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖
+
+ Test Files  7 passed (7)
+      Tests  215 passed (215)
+   Start at  02:04:57
+   Duration  15.68s (transform 468ms, setup 1.67s, collect 2.81s, tests 17.98s, environment 9.64s, prepare 1.26s)
+
+
+> strudel-sous@0.1.0 test:pure
+> node --import ./scripts/native-register.mjs --test tests/native/composition.test.mjs tests/native/contrast.test.mjs tests/native/engine.test.mjs
+
+(node:47976) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Γ£ö F4/F6/D3: fresh projects and tracks have independent, collision-resistant ids (4.6681ms)
+Γ£ö F6: external drag data cannot create unsupported instruments (0.3306ms)
+Γ£ö F9/C4: missing kit sounds are omitted without deleting their patterns (0.2882ms)
+Γ£ö F22/D3: duplication deep-copies patterns and every section part (0.3644ms)
+Γ£ö F22: track order changes code order and deletion cleans section references (1.4328ms)
+Γ£ö F12: empty and all-muted projects produce silence; solo has precedence (0.2375ms)
+Γ£ö D1/D2/F21: versioned JSON round-trip preserves all music and generated code (1.5058ms)
+Γ£ö F14/C5: successful draft save restores; quota failure retains last saved bytes (1.5778ms)
+Γ£ö C5: corrupt storage reads never overwrite existing bytes (0.1318ms)
+Γ£ö N1: malformed, unsupported and oversized composition files are rejected (1.9103ms)
+Γ£ö N1: import rejects missing references, duplicate ids and mismatched step lengths (0.5929ms)
+Γ£ö N1: unknown executable-looking properties are discarded, never evaluated (0.1668ms)
+Γ£ö N2: arrangements and section-loop playheads stay within their musical bounds (0.1727ms)
+Γ£ö F8/F10/C4: held notes, chord styles and synth effects produce different expressions (0.2603ms)
+Γ£ö C4: every catalog option generates JavaScript syntax (not a Strudel or audio test) (3.0285ms)
+Γ£ö D4/F13: highlighted code lines concatenate to the exact playback program (0.229ms)
+Γ£ö I9: documented text and essential cell tokens meet contrast in light (0.8412ms)
+Γ£ö I9: documented text and essential cell tokens meet contrast in dark (0.2146ms)
+(node:43960) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Γ£ö N3: Stop while loading prevents late evaluation and unlock starts synchronously (27.91ms)
+Γ£ö N3: failed initialization can be retried without a second AudioContext (2.3471ms)
+Γ£ö N3: the latest request wins while an earlier evaluation is in progress (3.7278ms)
+Γ£ö N3: reported evaluation errors reject even when Strudel resolves the promise (1.4985ms)
+Γ£ö N3: Stop invalidates previews waiting on initialization (1.4029ms)
+Γ£ö N3: preview failures are observable and reuse the unlocked context (1.325ms)
+Γä╣ tests 24
+Γä╣ suites 0
+Γä╣ pass 24
+Γä╣ fail 0
+Γä╣ cancelled 0
+Γä╣ skipped 0
+Γä╣ todo 0
+Γä╣ duration_ms 126.7431
+CLEAN VERIFICATION COMPLETED

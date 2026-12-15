@@ -1,0 +1,10 @@
+{
+  "purpose": "final source refresh on the unchanged exact-lock clean installation",
+  "checks": {
+    "src/components/App.tsx": true,
+    "src/components/TrackList.tsx": true,
+    "src/components/SongBar.tsx": true,
+    "src/components/PlaybackTimeline.tsx": true,
+    "tests/components/Transport.test.tsx": true
+  }
+}

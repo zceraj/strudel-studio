@@ -1,0 +1,14 @@
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\Users\\mateo\\OneDrive\\Documents\\ChatGPT\\GUI Design\\clean-install-check\\node_modules',
+npm warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\Users\mateo\OneDrive\Documents\ChatGPT\GUI Design\clean-install-check\node_modules\@tonaljs\note\node_modules\@tonaljs'] {
+npm warn cleanup       errno: -4048,
+npm warn cleanup       code: 'EPERM',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\Users\\mateo\\OneDrive\\Documents\\ChatGPT\\GUI Design\\clean-install-check\\node_modules\\@tonaljs\\note\\node_modules\\@tonaljs'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/zod-validation-error/-/zod-validation-error-4.0.2.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: C:\Users\mateo\OneDrive\Documents\ChatGPT\GUI Design\.work-tools\clean-npm-cache\_logs\2026-12-07T16_23_03_853Z-debug-0.log

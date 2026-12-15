@@ -1,0 +1,167 @@
+{
+  "first": {
+    "events": [
+      {
+        "id": 4,
+        "kind": "osc",
+        "time": 0.39,
+        "now": 0.28,
+        "hz": 523.2511596679688,
+        "stop": 1.4100000000000001
+      },
+      {
+        "id": 5,
+        "kind": "osc",
+        "time": 0.39,
+        "now": 0.28,
+        "hz": 130.8127899169922,
+        "stop": 1.4100000000000001
+      },
+      {
+        "id": 6,
+        "kind": "sample",
+        "time": 0.39,
+        "now": 0.28,
+        "buffer": 0.1,
+        "stop": 0.51
+      }
+    ],
+    "contexts": 1,
+    "disconnects": 3,
+    "now": 0.2906666666666667,
+    "roots": [
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": true,
+        "rms": 0
+      }
+    ]
+  },
+  "audible": {
+    "events": [
+      {
+        "id": 4,
+        "kind": "osc",
+        "time": 0.39,
+        "now": 0.28,
+        "hz": 523.2511596679688,
+        "stop": 1.4100000000000001
+      },
+      {
+        "id": 5,
+        "kind": "osc",
+        "time": 0.39,
+        "now": 0.28,
+        "hz": 130.8127899169922,
+        "stop": 1.4100000000000001
+      },
+      {
+        "id": 6,
+        "kind": "sample",
+        "time": 0.39,
+        "now": 0.28,
+        "buffer": 0.1,
+        "stop": 0.51
+      }
+    ],
+    "contexts": 1,
+    "disconnects": 3,
+    "now": 0.42133333333333334,
+    "roots": [
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": true,
+        "rms": 0.055315451261770975
+      }
+    ]
+  },
+  "next": {
+    "events": [
+      {
+        "id": 7,
+        "kind": "osc",
+        "time": 0.59,
+        "now": 0.48,
+        "hz": 261.6255798339844,
+        "stop": 2.6099999999999994
+      },
+      {
+        "id": 8,
+        "kind": "osc",
+        "time": 0.59,
+        "now": 0.48,
+        "hz": 130.8127899169922,
+        "stop": 2.6099999999999994
+      },
+      {
+        "id": 9,
+        "kind": "sample",
+        "time": 0.59,
+        "now": 0.48,
+        "buffer": 0.1,
+        "stop": 0.71
+      }
+    ],
+    "contexts": 1,
+    "disconnects": 6,
+    "now": 0.56,
+    "roots": [
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": false,
+        "rms": 0
+      },
+      {
+        "live": true,
+        "rms": 0
+      }
+    ]
+  },
+  "sync": {
+    "cycle": 1.5156666666666667,
+    "audio": 0.42133333333333334
+  },
+  "errors": [],
+  "fixture": "real generated notes and drums; local synthetic WAV"
+}

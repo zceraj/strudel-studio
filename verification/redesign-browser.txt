@@ -1,0 +1,51 @@
+
+> strudel-sous@0.1.0 test:e2e
+> playwright test
+
+
+Running 38 tests using 1 worker
+
+(node:32252) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\e2e\accessibility.spec.ts:5:3 ΓÇ║ I9/I10: named controls and keyboard composition in light theme (1.8s)
+  ok  2 tests\e2e\accessibility.spec.ts:5:3 ΓÇ║ I9/I10: named controls and keyboard composition in dark theme (936ms)
+  ok  3 tests\e2e\app_setup.spec.ts:3:1 ΓÇ║ app loads and shows generated Strudel code (248ms)
+  ok  4 tests\e2e\composition-files.spec.ts:9:1 ΓÇ║ F5: first-use guidance can finish, stays dismissed after reload, and reopens from Help (573ms)
+  ok  5 tests\e2e\composition-files.spec.ts:19:1 ΓÇ║ F14/F16/D1/D2: Save draft restores a composition after reload (569ms)
+  ok  6 tests\e2e\composition-files.spec.ts:28:1 ΓÇ║ F21/N1: exported JSON is editable, can be imported, and code export matches the preview (1.0s)
+  ok  7 tests\e2e\composition-files.spec.ts:48:1 ΓÇ║ N1/C5: invalid import keeps the current composition and provides an error (394ms)
+  ok  8 tests\e2e\composition-files.spec.ts:56:1 ΓÇ║ F21: Copy code writes the exact program to the clipboard (428ms)
+  ok  9 tests\e2e\composition-files.spec.ts:66:1 ΓÇ║ N4: cancelling example replacement, deleting, and undoing preserve work (638ms)
+  ok 10 tests\e2e\real-engine.spec.ts:12:1 ΓÇ║ C2/C4: real Strudel executes generated oscillator notes and held durations (962ms)
+  ok 11 tests\e2e\real-engine.spec.ts:21:1 ΓÇ║ C2/C4: real Strudel executes generated chord voicings and arpeggios (772ms)
+  ok 12 tests\e2e\redesign.spec.ts:9:1 ΓÇ║ GUI1/GUI2: search, categories, project menu navigation and focus (319ms)
+  ok 13 tests\e2e\redesign.spec.ts:27:1 ΓÇ║ GUI3: guided Kick cells are the editable cells, and progress survives track selection (623ms)
+  ok 14 tests\e2e\redesign.spec.ts:44:1 ΓÇ║ GUI5/GUI6: keyboard labels and actual synth ranges remain usable (429ms)
+  ok 15 tests\e2e\redesign.spec.ts:55:1 ΓÇ║ GUI7: compact track actions rename, duplicate and keep focus recoverable (648ms)
+  ok 16 tests\e2e\redesign.spec.ts:75:3 ΓÇ║ GUI9: contained responsive layout at 400px (527ms)
+  ok 17 tests\e2e\redesign.spec.ts:75:3 ΓÇ║ GUI9: contained responsive layout at 768px (543ms)
+  ok 18 tests\e2e\redesign.spec.ts:75:3 ΓÇ║ GUI9: contained responsive layout at 1024px (475ms)
+  ok 19 tests\e2e\redesign.spec.ts:75:3 ΓÇ║ GUI9: contained responsive layout at 1440px (477ms)
+  ok 20 tests\e2e\redesign.spec.ts:88:1 ΓÇ║ GUI9: 125 and 150 percent content scaling retains controls (510ms)
+  ok 21 tests\e2e\workspace.spec.ts:40:1 ΓÇ║ F4: a new project starts empty (183ms)
+  ok 22 tests\e2e\workspace.spec.ts:45:1 ΓÇ║ I1: the four workspace areas are present and labelled (190ms)
+  ok 23 tests\e2e\workspace.spec.ts:52:1 ΓÇ║ F6: dragging an instrument onto the tracks adds it at the bottom (449ms)
+  ok 24 tests\e2e\workspace.spec.ts:62:1 ΓÇ║ F8 / I11: drums and instruments show different controls (449ms)
+  ok 25 tests\e2e\workspace.spec.ts:79:1 ΓÇ║ I3: the selected track is highlighted and its editor shown (582ms)
+  ok 26 tests\e2e\workspace.spec.ts:90:1 ΓÇ║ I4 / F7: toggling a cell changes its appearance and the code immediately (408ms)
+  ok 27 tests\e2e\workspace.spec.ts:103:1 ΓÇ║ every step in a grid is the same width (342ms)
+  ok 28 tests\e2e\workspace.spec.ts:112:1 ΓÇ║ chords: drag on the timeline to place a chord, drag its edge to make it longer (652ms)
+  ok 29 tests\e2e\workspace.spec.ts:136:1 ΓÇ║ C3 / I10: build and play a pattern using only the graphical controls (552ms)
+  ok 30 tests\e2e\workspace.spec.ts:154:1 ΓÇ║ F11 / I5: Play starts playback with a moving playhead, Stop ends it (575ms)
+  ok 31 tests\e2e\workspace.spec.ts:170:1 ΓÇ║ F12: mute and solo change what is sent to Strudel (1.4s)
+  ok 32 tests\e2e\workspace.spec.ts:188:1 ΓÇ║ I2: Mute and Solo have tooltips (338ms)
+  ok 33 tests\e2e\workspace.spec.ts:194:1 ΓÇ║ I2: playback and recording controls have tooltips (331ms)
+  ok 34 tests\e2e\workspace.spec.ts:202:3 ΓÇ║ code panel on smaller screens ΓÇ║ mid-size: starts collapsed on the side and opens over the workspace (312ms)
+  ok 35 tests\e2e\workspace.spec.ts:221:3 ΓÇ║ code panel on smaller screens ΓÇ║ phone: the code sits below the workspace (295ms)
+(node:41768) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 36 tests\e2e\mobile-audio.spec.ts:70:1 ΓÇ║ F11 (phone): tapping Play unlocks audio during the tap and Strudel uses that context (1.1s)
+  ok 37 tests\e2e\mobile-audio.spec.ts:86:1 ΓÇ║ F11 (phone): tapping a drum cell to preview it also unlocks audio (479ms)
+  ok 38 tests\e2e\mobile-audio.spec.ts:101:1 ΓÇ║ F11 (phone): Play resumes audio again after the phone suspended it (652ms)
+
+  38 passed (25.0s)

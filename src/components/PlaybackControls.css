@@ -1,0 +1,219 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  min-height: 64px;
+  padding: 10px 20px;
+  background: var(--surface);
+  border-block: 1px solid var(--line);
+}
+.transport {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  min-width: 106px;
+  padding: 8px 17px;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 750;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--accent) 45%, var(--bg));
+}
+.transport:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+.transport svg {
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
+}
+.transport-state {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 110px;
+  font-size: 0.77rem;
+  font-weight: 600;
+}
+.transport-state small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 0.69rem;
+}
+.state-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cell-line);
+}
+.state-dot.active {
+  background: var(--keys);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--keys) 15%, transparent);
+}
+.history-actions {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding-left: 12px;
+  border-left: 1px solid var(--line);
+}
+.history-actions .btn {
+  border-color: transparent;
+  background: transparent;
+  padding: 6px 8px;
+}
+.tempo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.tempo input {
+  width: clamp(70px, 9vw, 140px);
+}
+.tempo output {
+  color: var(--fg);
+  font-size: 1rem;
+  font-weight: 700;
+  min-width: 73px;
+  font-variant-numeric: tabular-nums;
+}
+.tempo output small {
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 500;
+}
+.transport-meter {
+  font-size: 0.9rem;
+  font-weight: 650;
+  padding-left: 14px;
+  border-left: 1px solid var(--line);
+}
+.transport-meter small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.67rem;
+  font-weight: 400;
+}
+.toolbar-error {
+  flex-basis: 100%;
+  color: var(--danger);
+  font-size: 0.8rem;
+}
+@media (max-width: 1000px) {
+  .history-actions span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .toolbar {
+    gap: 9px;
+    padding: 9px 12px;
+  }
+  .transport-state {
+    display: none;
+  }
+  .transport-meter {
+    display: none;
+  }
+  .transport {
+    min-width: 90px;
+  }
+  .tempo {
+    gap: 6px;
+  }
+  .tempo > span {
+    display: none;
+  }
+  .tempo input {
+    width: 65px;
+  }
+  .history-actions {
+    padding-left: 4px;
+  }
+}
+
+.clear-workspace {
+  min-height: 40px;
+  gap: 7px;
+  border-color: color-mix(in srgb, var(--danger) 65%, var(--surface));
+  color: var(--danger);
+  background: transparent;
+  white-space: nowrap;
+}
+.clear-workspace:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--danger) 10%, var(--surface));
+  border-color: var(--danger);
+}
+.clear-workspace:active:not(:disabled) {
+  background: color-mix(in srgb, var(--danger) 18%, var(--surface));
+}
+.transport-meter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  min-height: 32px;
+  font-size: 0.85rem;
+  font-weight: 550;
+}
+.transport-meter .ui-icon {
+  color: var(--muted);
+  width: 17px;
+  height: 17px;
+}
+@media (max-width: 760px) {
+  .clear-workspace {
+    width: 40px;
+    padding: 7px;
+  }
+  .clear-label {
+    display: none;
+  }
+  .transport-meter {
+    display: flex;
+    padding-left: 7px;
+    font-size: 0.78rem;
+  }
+  .transport-meter .ui-icon {
+    display: none;
+  }
+  .toolbar {
+    gap: 8px;
+  }
+  .tempo input {
+    width: 62px;
+  }
+}
+@media (max-width: 460px) {
+  .tempo {
+    margin-left: auto;
+  }
+  .tempo output {
+    min-width: 65px;
+  }
+  .transport {
+    min-width: 78px;
+    padding: 8px 12px;
+  }
+  .history-actions {
+    gap: 0;
+    padding-left: 0;
+  }
+  .history-actions .btn {
+    padding: 6px;
+  }
+  .transport-meter {
+    margin-left: auto;
+  }
+}

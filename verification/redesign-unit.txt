@@ -1,0 +1,228 @@
+
+> strudel-sous@0.1.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v3.2.7 C:/Users/mateo/OneDrive/Documents/ChatGPT/GUI Design/redesign/strudel-sous
+
+ Γ£ô tests/model/codegen.test.ts > C4: drum code mirrors the grid > groups steps by beat and collapses silent beats 1ms
+ Γ£ô tests/model/codegen.test.ts > C4: drum code mirrors the grid > layers rows with commas, adds the sample number and the kit 1ms
+ Γ£ô tests/model/codegen.test.ts > C4: drum code mirrors the grid > leaves out drums the kit does not have, and empty rows 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: drum code mirrors the grid > adds .gain() only when the volume is not 1 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: notes code > writes notes in the same column as a chord 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: notes code > holds longer notes with "_" and splits overlapping notes into lanes 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: notes code > adds the guitar tone as a sample number and synth controls only for synths 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: chord code > writes one chord per bar inside < > 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: chord code > uses the coarsest grid that fits each bar 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: chord code > holds a chord with "_" and rests where there is no chord 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: chord code > splits a chord that crosses a bar line 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: chord code > follows the key and uses 7th chords when asked 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: chord code > writes the play style and range 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: chord code > a track with no chords plays nothing 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: the whole program > outputs silence for an empty project 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: the whole program > layers tracks with stack() and a comment per track 0ms
+ Γ£ô tests/model/codegen.test.ts > C4: the whole program > F12: muted tracks are left out, and soloed tracks play alone 0ms
+ Γ£ô tests/model/codegen.test.ts > loop length: each track loops on its own number of bars > writes only the repeating part of a loop 0ms
+ Γ£ô tests/model/codegen.test.ts > loop length: each track loops on its own number of bars > writes runs of the same bar once with "!", but writes single words out 0ms
+ Γ£ô tests/model/codegen.test.ts > loop length: each track loops on its own number of bars > a drum loop that is the same every bar comes out like a 1-bar loop 0ms
+ Γ£ô tests/model/codegen.test.ts > loop length: each track loops on its own number of bars > a drum fill in bar 4 changes only that row 0ms
+ Γ£ô tests/model/codegen.test.ts > loop length: each track loops on its own number of bars > writes a 2-bar melody as two items in < > 0ms
+ Γ£ô tests/model/codegen.test.ts > loop length: each track loops on its own number of bars > plays a note held across a bar line again at the start of the next bar 0ms
+ Γ£ô tests/model/codegen.test.ts > loop length: each track loops on its own number of bars > chord timelines follow the track length 0ms
+ Γ£ô tests/model/codegen.test.ts > loop length: each track loops on its own number of bars > tracks of different lengths are layered in one stack() 5ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit default 3ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit AJKPercusyn 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit AkaiLinn 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit AkaiMPC60 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit AkaiXR10 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit AlesisHR16 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit AlesisSR16 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit BossDR110 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit BossDR220 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit BossDR55 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit BossDR550 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit CasioRZ1 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit CasioSK1 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit CasioVL1 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit DoepferMS404 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit EmuDrumulator 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit EmuModular 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit EmuSP12 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit KorgDDM110 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit KorgKPR77 0ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit KorgKR55 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit KorgKRZ 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit KorgM1 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit KorgMinipops 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit KorgT3 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit Linn9000 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit LinnDrum 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit LinnLM1 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit LinnLM2 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit MFB512 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit MPC1000 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit OberheimDMX 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RhodesPolaris 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RhythmAce 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandCompurhythm1000 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandCompurhythm78 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandCompurhythm8000 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandD110 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandD70 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandDDR30 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandJD990 5ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandMC202 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandMC303 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandMT32 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandR8 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandS50 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandSystem100 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandTR505 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandTR606 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandTR626 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandTR707 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandTR808 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit RolandTR909 2ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit SakataDPM48 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit SequentialCircuitsDrumtracks 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit SequentialCircuitsTom 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit SergeModular 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit SimmonsSDS400 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit SimmonsSDS5 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit SoundmastersR88 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit UnivoxMicroRhythmer12 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit ViscoSpaceDrum 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit XdrumLM8953 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit YamahaRM50 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit YamahaRX21 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit YamahaRX5 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit YamahaRY30 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > every drum and sample number in kit YamahaTG33 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument piano in notes and every chord style, key and range 10ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument fmpiano in notes and every chord style, key and range 11ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument organ in notes and every chord style, key and range 6ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument clavi in notes and every chord style, key and range 5ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument marimba in notes and every chord style, key and range 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument vibraphone in notes and every chord style, key and range 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument xylophone in notes and every chord style, key and range 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument glockenspiel in notes and every chord style, key and range 2ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument tubularbells in notes and every chord style, key and range 2ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument guitar in notes and every chord style, key and range 16ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument harp in notes and every chord style, key and range 4ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument folkharp in notes and every chord style, key and range 4ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument strumstick in notes and every chord style, key and range 5ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument sax in notes and every chord style, key and range 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument recorder in notes and every chord style, key and range 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument harmonica in notes and every chord style, key and range 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument synthbass in notes and every chord style, key and range 2ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument lead in notes and every chord style, key and range 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument softsynth in notes and every chord style, key and range 2ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > instrument puretone in notes and every chord style, key and range 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > drum, notes and chord loops of 2 bars 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > drum, notes and chord loops of 4 bars 1ms
+ Γ£ô tests/model/codegen.test.ts > C4 / C6: every option produces code Strudel can parse, using only supported features > drum, notes and chord loops of 8 bars 1ms
+ Γ£ô tests/model/song.test.ts > sections and the arrangement > a project is a plain loop until you make a song 4ms
+ Γ£ô tests/model/song.test.ts > sections and the arrangement > adds empty sections, copies, and repeats, with names in order 1ms
+ Γ£ô tests/model/song.test.ts > sections and the arrangement > removing a place in the song deletes a section only when it plays nowhere else 1ms
+ Γ£ô tests/model/song.test.ts > sections and the arrangement > moves sections earlier and later 0ms
+ Γ£ô tests/model/song.test.ts > sections and the arrangement > sets which bars a track plays in, and a section length change keeps the pattern 1ms
+ Γ£ô tests/model/song.test.ts > song code > names each track, stacks each section, and arranges them 2ms
+ Γ£ô tests/model/song.test.ts > song code > a section with nothing in it is silence, and one section can play on its own 1ms
+ Γ£ô tests/model/song.test.ts > song code > a song of one section with every bar playing is written as plain layered tracks 0ms
+ Γ£ô tests/model/song.test.ts > song code > muted tracks leave every section 0ms
+ Γ£ô tests/model/song.test.ts > song code > makes safe, unique names 0ms
+ Γ£ô tests/model/song.test.ts > song code > every song is code Strudel can parse 6ms
+ Γ£ô tests/model/song.test.ts > the playhead in a song > without a song, the bar simply counts up 0ms
+ Γ£ô tests/model/song.test.ts > the playhead in a song > finds the section and the bar within it 0ms
+ Γ£ô tests/model/song.test.ts > the playhead in a song > follows arrange(): each section starts its loops from bar 1, and carries on the next time round 0ms
+ Γ£ô tests/model/song.test.ts > the playhead in a song > a section on repeat counts its own bars 0ms
+ Γ£ô tests/model/persistence.test.ts > F14/F16/F21/D1/D2: portable compositions and browser drafts > round-trips every track setting, nested pattern, section and generated program 6ms
+ Γ£ô tests/model/persistence.test.ts > F14/F16/F21/D1/D2: portable compositions and browser drafts > writes a save timestamp and restores it with the complete model 2ms
+ Γ£ô tests/model/persistence.test.ts > F14/F16/F21/D1/D2: portable compositions and browser drafts > C5: a storage failure leaves the prior save intact and the edited model available 2ms
+ Γ£ô tests/model/persistence.test.ts > F14/F16/F21/D1/D2: portable compositions and browser drafts > N1: rejects corrupt files, future versions and references to missing tracks 1ms
+ Γ£ô tests/model/persistence.test.ts > F14/F16/F21/D1/D2: portable compositions and browser drafts > F22: copies are independent and reordering preserves section participation 1ms
+ Γ£ô tests/model/project.test.ts > F4: a new project starts from scratch > has a default name and tempo and no tracks 3ms
+ Γ£ô tests/model/project.test.ts > F4: a new project starts from scratch > new tracks have nothing filled in: no drum hits, no notes, no chords 1ms
+ Γ£ô tests/model/project.test.ts > F4: a new project starts from scratch > piano and guitar open in the Chords view, bass and winds in Notes 0ms
+ Γ£ô tests/model/project.test.ts > D3: each track keeps its own id, instrument, sound, pattern and settings > gives every new track a unique id 0ms
+ Γ£ô tests/model/project.test.ts > D3: each track keeps its own id, instrument, sound, pattern and settings > creates tracks with all required properties 0ms
+ Γ£ô tests/model/project.test.ts > D3: each track keeps its own id, instrument, sound, pattern and settings > keeps each track independent of the others 0ms
+ Γ£ô tests/model/project.test.ts > D3: each track keeps its own id, instrument, sound, pattern and settings > creates tracks from the sidebar tiles 0ms
+ Γ£ô tests/model/project.test.ts > D4: changes to the model keep the generated code in sync > starts with silence 10ms
+ Γ£ô tests/model/project.test.ts > D4: changes to the model keep the generated code in sync > updates the code when a drum step changes 3ms
+ Γ£ô tests/model/project.test.ts > D4: changes to the model keep the generated code in sync > F9: changing the kit updates .bank() 2ms
+ Γ£ô tests/model/project.test.ts > D4: changes to the model keep the generated code in sync > F10: tempo and volume changes appear in the code 1ms
+ Γ£ô tests/model/project.test.ts > D4: changes to the model keep the generated code in sync > F6: adding tracks puts them at the bottom and layers them with stack() 2ms
+ Γ£ô tests/model/project.test.ts > D4: changes to the model keep the generated code in sync > F22: removing a track removes it from the project data and the code 1ms
+ Γ£ô tests/model/project.test.ts > loop length per track > drums and Notes tracks start as 1-bar loops, Chords tracks as 4 bars 0ms
+ Γ£ô tests/model/project.test.ts > loop length per track > a longer loop repeats what is already there, so it sounds the same 1ms
+ Γ£ô tests/model/project.test.ts > loop length per track > a shorter loop cuts the end, and reports when that loses something 0ms
+ Γ£ô tests/components/App.test.tsx > F4: a new project starts empty > has no tracks, nothing selected and plays silence 88ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > F5: first-visit guide is dismissible, remembered and reopenable 287ms
+ Γ£ô tests/components/App.test.tsx > F4: a new project starts empty > a new track has nothing filled in 378ms
+ Γ£ô tests/components/App.test.tsx > F6: adding an instrument creates a track > lists the drum kit and every instrument grouped by type 47ms
+ Γ£ô tests/components/Redesign.test.tsx > GUI1: search reveals collapsed sounds, handles no results and can be cleared 627ms
+ Γ£ô tests/components/App.test.tsx > F6: adding an instrument creates a track > clicking a tile adds the track at the bottom and selects it 258ms
+ Γ£ô tests/components/App.test.tsx > F6: adding an instrument creates a track > dropping a dragged tile adds the track 75ms
+ Γ£ô tests/components/Redesign.test.tsx > GUI2: project disclosure supports arrows, Escape and focus return 218ms
+ Γ£ô tests/components/App.test.tsx > F7 / D4: toggling a step updates the cell and the code together > turns a kick step on and off 265ms
+ Γ£ô tests/components/App.test.tsx > F7 / D4: toggling a step updates the cell and the code together > adds a note on the piano roll (default length: an eighth) 274ms
+ Γ£ô tests/components/Redesign.test.tsx > GUI3: contextual beat guidance points to the real Kick cells and removes highlights when dismissed 578ms
+ Γ£ô tests/components/Redesign.test.tsx > GUI4: all 16 steps are numbered and extending the loop explains repetition 102ms
+ Γ£ô tests/components/App.test.tsx > Chords view > places chords on the timeline with the chord buttons 211ms
+ Γ£ô tests/components/Redesign.test.tsx > GUI5: synth dials retain the real 0 to 8 half-step values 134ms
+ Γ£ô tests/components/Redesign.test.tsx > GUI6: every piano key shows its pitch and distinguishes shortcut and click keys 99ms
+ Γ£ô tests/components/Redesign.test.tsx > GUI7: section guidance states copy, reuse and shared-pattern behavior 72ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > F22/N4: rename, duplicate, reorder, delete, undo and redo preserve the composition 1476ms
+ Γ£ô tests/components/App.test.tsx > Chords view > a progression fills the timeline, and the play style changes the code 227ms
+ Γ£ô tests/components/App.test.tsx > Chords view > can switch to the Notes view 217ms
+ Γ£ô tests/components/Redesign.test.tsx > GUI8: code wrapping changes presentation without changing the program 246ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > F14/F16: saves the draft and restores its model after remounting 368ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > N1/C5: malformed import preserves the existing workspace 178ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > N1: validated import requires confirmation and Cancel keeps the original 247ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > N3: Stop during loading cannot be undone by late async completion 173ms
+ Γ£ô tests/components/App.test.tsx > Notes view: keyboard > playing a key previews it; with Record on it is written into the pattern 638ms
+ Γ£ô tests/components/App.test.tsx > Notes view: keyboard > computer keys play notes (musical typing) 328ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > F15: unsaved edits prevent unload, and saving removes the warning 202ms
+ Γ£ô tests/components/App.test.tsx > F8 / I11: the editor shows controls that fit the instrument type > drums show a drum grid and no pitch controls 122ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > C5/I6: save failure gives feedback and retains the current tracks 235ms
+ Γ£ô tests/components/App.test.tsx > F8 / I11: the editor shows controls that fit the instrument type > instruments show key and scale and no drum controls; synths also show Grit 227ms
+ Γ£ô tests/components/FinalFeatures.test.tsx > F9: replacing a drum row changes its sample expression and keeps the rhythm 373ms
+ Γ£ô tests/components/App.test.tsx > F8 / I11: the editor shows controls that fit the instrument type > the guitar has a Tone control 108ms
+ Γ£ô tests/components/App.test.tsx > F9: choosing a different sound updates the track and the code > switching drum kits changes .bank() 244ms
+ Γ£ô tests/components/App.test.tsx > F9: choosing a different sound updates the track and the code > switching instrument changes .s(), the name and the colour 260ms
+ Γ£ô tests/components/App.test.tsx > F10: changing parameters updates the value and the code > tempo 18ms
+ Γ£ô tests/components/App.test.tsx > F10: changing parameters updates the value and the code > track volume and synth FM 526ms
+ Γ£ô tests/components/App.test.tsx > F11 / I6: Play and Stop > Play sends the generated code to Strudel, and Stop stops it 146ms
+ Γ£ô tests/components/App.test.tsx > F11 / I6: Play and Stop > shows an error if playback fails 118ms
+ Γ£ô tests/components/App.test.tsx > I5: the playhead follows Strudel > highlights the current step while playing 473ms
+ Γ£ô tests/components/App.test.tsx > I5: the playhead follows Strudel > the track area has a bar ruler as long as the section, and one playhead line through every track 548ms
+ Γ£ô tests/components/App.test.tsx > F12: mute and solo > Mute removes only that track from the code 344ms
+ Γ£ô tests/components/App.test.tsx > F12: mute and solo > Solo plays only the soloed track 389ms
+ Γ£ô tests/components/App.test.tsx > F12: mute and solo > Mute and Solo on the same track turn each other off 511ms
+ Γ£ô tests/components/App.test.tsx > F13: the code panel follows visual edits without typing > has no text box for typing code 12ms
+ Γ£ô tests/components/App.test.tsx > F13: the code panel follows visual edits without typing > highlights the lines of the selected track 129ms
+ Γ£ô tests/components/App.test.tsx > F13: the code panel follows visual edits without typing > can be collapsed and shown again 124ms
+ Γ£ô tests/components/App.test.tsx > F22: deleting a track > removes it from the list and the code 281ms
+ Γ£ô tests/components/App.test.tsx > Clear workspace > is disabled when there is nothing to clear 42ms
+ Γ£ô tests/components/App.test.tsx > Clear workspace > asks first, then removes every track (Cancel keeps them) 744ms
+ Γ£ô tests/components/App.test.tsx > I2: controls have descriptive tooltips > Mute, Solo, Play and Tempo 140ms
+ Γ£ô tests/components/App.test.tsx > I3 / I4: the selected track is highlighted and its editor shown, in its category colour > moves the highlight and editor to the clicked track 282ms
+ Γ£ô tests/components/App.test.tsx > navigation bar > shows the app name and marks Workspace as the current page 14ms
+ Γ£ô tests/components/App.test.tsx > navigation bar > does not show links to removed platform features 9ms
+ Γ£ô tests/components/App.test.tsx > loop length and bar tabs > a longer drum loop repeats the beat, and each bar can then be edited on its own 454ms
+ Γ£ô tests/components/App.test.tsx > loop length and bar tabs > asks before a shorter loop deletes bars 714ms
+ Γ£ô tests/components/App.test.tsx > loop length and bar tabs > a piano switched to Notes can use all 4 bars of its loop 470ms
+ Γ£ô tests/components/App.test.tsx > sections and the song > starts with one section that new tracks join, and a song always keeps at least one 160ms
+ Γ£ô tests/components/App.test.tsx > sections and the song > adds sections and chooses which tracks play in each 722ms
+ Γ£ô tests/components/App.test.tsx > sections and the song > the song can be renamed by double-clicking its name 682ms
+ Γ£ô tests/components/App.test.tsx > sections and the song > a section can have a custom name typed in, from the bottom of the name list 773ms
+ Γ£ô tests/components/App.test.tsx > sections and the song > new tracks join the selected section, and a section can loop on its own 427ms
+ Γ£ô tests/components/App.test.tsx > sections and the song > shows the playhead in the section that is playing 406ms
+ Γ£ô tests/components/App.test.tsx > sections and the song > Clear workspace goes back to one empty section 363ms
+
+ Test Files  7 passed (7)
+      Tests  215 passed (215)
+   Start at  02:02:59
+   Duration  18.33s (transform 636ms, setup 3.02s, collect 4.26s, tests 19.82s, environment 14.87s, prepare 2.19s)
+

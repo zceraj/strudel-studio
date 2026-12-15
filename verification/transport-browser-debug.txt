@@ -1,0 +1,16 @@
+
+> strudel-sous@0.1.0 test:e2e
+> playwright test tests/e2e/transport.spec.ts
+
+
+Running 5 tests using 1 worker
+
+(node:19208) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\e2e\transport.spec.ts:67:3 ΓÇ║ transport interaction contracts ΓÇ║ GUI-R14: native pointer/keyboard seeking, bar entry and beginning control work before Play (1.3s)
+  ok 2 tests\e2e\transport.spec.ts:98:3 ΓÇ║ transport interaction contracts ΓÇ║ GUI-R15: follow tracks across reused occurrences; manually selecting a section pauses following (620ms)
+  ok 3 tests\e2e\transport.spec.ts:116:3 ΓÇ║ transport interaction contracts ΓÇ║ GUI-R14: long-song seek controls fit at phone and 200 percent equivalent viewport widths (306ms)
+  ok 4 tests\e2e\transport.spec.ts:202:3 ΓÇ║ real Strudel seeking ΓÇ║ GUI-R14: seeking changes actual notes, chases held voices, keeps drums aligned and disconnects old output (1.2s)
+  ok 5 tests\e2e\transport.spec.ts:266:3 ΓÇ║ real Strudel seeking ΓÇ║ GUI-R14: held chord progressions, repeated rapid seeks and live tempo remain on one audio clock (1.8s)
+
+  5 passed (6.3s)
