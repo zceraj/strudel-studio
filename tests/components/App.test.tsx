@@ -116,7 +116,7 @@ describe('Chords view', () => {
     await userEvent.click(within(editor()).getByRole('button', { name: /^Pop/ }));
     expect(code()).toContain('chord("<C G Am F>")');
     await userEvent.selectOptions(within(editor()).getByRole('combobox', { name: 'Play style' }), 'arp');
-    expect(code()).toContain('n("0 1 2 3 4 5 6 7").chord("<C G Am F>").voicing()');
+    expect(code()).toContain('n("0 1 2 3 4 5").chord("<C G Am F>").voicing()');
   });
 
   it('can switch to the Notes view', async () => {

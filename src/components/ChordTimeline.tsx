@@ -23,6 +23,9 @@ interface Props {
   playStep: number | null;
 }
 
+/** Chord name for people: Strudel writes a major 7th as ^7, musicians read maj7. */
+const chordLabel = (track: InstrumentTrack, degree: number) => chordName(track, degree).replace('^7', 'maj7');
+
 const blockAt = (chords: ChordBlock[], e: number) => chords.find((c) => e >= c.start && e < c.start + c.len);
 /** Longest a chord starting at `start` can be without running into the next chord or past the end of the loop. */
 const maxLen = (chords: ChordBlock[], start: number, total: number, except?: ChordBlock) =>
@@ -103,7 +106,7 @@ export default function ChordTimeline({ track, onChange, playBar, playStep }: Pr
     <div className="chords-view">
       <span className="label">
         {selected
-          ? `1 · Pick a chord to replace the selected ${chordName(track, selected.degree)}`
+          ? `1 · Pick a chord to replace the selected ${chordLabel(track, selected.degree)}`
           : `1 · Pick a chord · they all fit ${NOTE_NAMES[track.root]} ${chordFamily(track.scale)}`}
       </span>
       <div className="pads" role="group" aria-label="Chords in this key">
@@ -113,14 +116,14 @@ export default function ChordTimeline({ track, onChange, playBar, playStep }: Pr
             type="button"
             className="pad"
             aria-pressed={d === armed}
-            aria-label={selected ? `Change selected chord to ${chordName(track, d)}` : `Use ${chordName(track, d)}`}
+            aria-label={selected ? `Change selected chord to ${chordLabel(track, d)}` : `Use ${chordLabel(track, d)}`}
             onClick={() => {
               setArmed(d);
               if (selected) setChords(chords.map((c) => (c === selected ? { ...c, degree: d } : c)));
               previewNotes(track, chordPreviewNotes(track, d), 0.8);
             }}
           >
-            <b>{chordName(track, d)}</b>
+            <b>{chordLabel(track, d)}</b>
             <i>{set.roman[d]}</i>
           </button>
         ))}
@@ -138,7 +141,7 @@ export default function ChordTimeline({ track, onChange, playBar, playStep }: Pr
         <Select label="New chord length" value={newLen} options={CHORD_LENGTHS} onChange={setNewLen} />
         {selected && (
           <button type="button" className="btn" onClick={remove}>
-            Remove {chordName(track, selected.degree)}
+            Remove {chordLabel(track, selected.degree)}
           </button>
         )}
       </div>
@@ -172,7 +175,7 @@ export default function ChordTimeline({ track, onChange, playBar, playStep }: Pr
                 .filter(Boolean)
                 .join(' ')}
               style={{ gridColumn: e + 1 }}
-              aria-label={`Add ${chordName(track, armed)} at bar ${Math.floor(e / EIGHTHS_PER_BAR) + 1}, eighth ${(e % EIGHTHS_PER_BAR) + 1}`}
+              aria-label={`Add ${chordLabel(track, armed)} at bar ${Math.floor(e / EIGHTHS_PER_BAR) + 1}, eighth ${(e % EIGHTHS_PER_BAR) + 1}`}
               onPointerDown={(ev) => {
                 ev.preventDefault();
                 const b = place(e);
@@ -192,7 +195,7 @@ export default function ChordTimeline({ track, onChange, playBar, playStep }: Pr
                   .join(' ')}
                 style={{ gridColumn: `${c.start + 1} / span ${c.len}` }}
                 aria-pressed={c.start === selStart}
-                aria-label={`${chordName(track, c.degree)} for ${c.len} eighth${c.len > 1 ? 's' : ''}, bar ${Math.floor(c.start / EIGHTHS_PER_BAR) + 1}`}
+                aria-label={`${chordLabel(track, c.degree)} for ${c.len} eighth${c.len > 1 ? 's' : ''}, bar ${Math.floor(c.start / EIGHTHS_PER_BAR) + 1}`}
                 onPointerDown={(ev) => {
                   if ((ev.target as HTMLElement).dataset.handle) {
                     ev.preventDefault();
@@ -205,7 +208,7 @@ export default function ChordTimeline({ track, onChange, playBar, playStep }: Pr
                   previewChord(track, c.degree);
                 }}
               >
-                <b>{chordName(track, c.degree)}</b>
+                <b>{chordLabel(track, c.degree)}</b>
                 <i>{set.roman[c.degree]}</i>
                 <span className="chord-handle" data-handle="1" title="Drag to change length" />
               </button>
