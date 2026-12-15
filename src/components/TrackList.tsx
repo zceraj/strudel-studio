@@ -198,7 +198,7 @@ export default function TrackList({
             Tracks <small>{tracks.length}</small>
           </h2>
         </div>
-        {sectionContext && (
+        {sectionContext && tracks.length > 0 && (
           <p className="track-section-context" role="status" aria-label="Tracks section">
             {sectionContext}
           </p>
@@ -207,7 +207,7 @@ export default function TrackList({
           <p>Select a track to open its editor</p>
           <p>Mute / Solo apply to the whole song.</p>
         </div>
-        {section && (
+        {section && tracks.length > 0 && (
           <p
             className="participation-legend"
             title="Click a track's numbered bars to change where it plays in this section."
@@ -365,7 +365,7 @@ export default function TrackList({
         <li className="drop">
           {tracks.length
             ? 'Drop here to add a track'
-            : 'No tracks yet. Drag the drum kit or an instrument here, or click one on the left.'}
+            : 'No tracks yet. Drag the drum kit or an instrument here, or pick one from the sound shelf.'}
           {!tracks.length && (
             <div>
               <strong>Make your first loop.</strong> Add a drum kit, then click cells in its editor to place beats.

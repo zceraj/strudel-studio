@@ -36,7 +36,7 @@ beforeEach(() => {
 describe('F4: a new project starts empty', () => {
   it('has no tracks, nothing selected and plays silence', () => {
     expect(tracks()).toHaveLength(0);
-    expect(within(editor()).getByText(/Add a track from the left/)).toBeInTheDocument();
+    expect(within(editor()).getByText(/Add a track from the sound shelf/)).toBeInTheDocument();
     expect(code()).toBe('setcpm(110/4) // 110 BPM, 4 beats per cycle\nsilence');
   });
 
@@ -344,7 +344,7 @@ describe('Clear workspace', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Clear all' }));
     expect(tracks()).toHaveLength(0);
     expect(code()).toContain('silence');
-    expect(within(editor()).getByText(/Add a track from the left/)).toBeInTheDocument();
+    expect(within(editor()).getByText(/Add a track from the sound shelf/)).toBeInTheDocument();
   });
 });
 

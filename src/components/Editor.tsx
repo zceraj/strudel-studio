@@ -24,7 +24,7 @@ export default function Editor({ track, onChange, position, guideKick }: Props) 
       tabIndex={-1}
     >
       {!track ? (
-        <p className="hint">Add a track from the left, then select it to edit it here.</p>
+        <p className="hint">Add a track from the sound shelf, then select it to edit it here.</p>
       ) : (
         <>
           <div className="editor-title">
