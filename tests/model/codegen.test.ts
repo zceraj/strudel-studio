@@ -147,7 +147,7 @@ describe('C4: chord code', () => {
     expect(trackToCode(piano(chords, { style: 'hold' }))).toBe('chord("<C ~ ~ ~>").voicing().s("piano")');
     expect(trackToCode(piano(chords))).toBe('chord("<C ~ ~ ~>").struct("x x x x").voicing().s("piano")');
     expect(trackToCode(piano(chords, { style: 'arp', range: 4 }))).toBe(
-      'n("0 1 2 3 4 5 6 7").chord("<C ~ ~ ~>").anchor("c4").voicing().s("piano")',
+      'n("0 1 2 3 4 5").chord("<C ~ ~ ~>").anchor("c4").voicing().s("piano")',
     );
   });
 

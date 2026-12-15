@@ -281,8 +281,10 @@ export const CHORD_STYLES: Record<string, { label: string; pat?: string; arp?: b
   hold: { label: 'Hold' },
   beats: { label: 'On every beat', pat: 'x x x x' },
   pop: { label: 'Pop rhythm', pat: 'x ~ x x ~ x x ~' },
-  offbeat: { label: 'Off-beats', pat: '~ x ~ x' },
-  arp: { label: 'Arpeggio up', pat: '0 1 2 3 4 5 6 7', arp: true },
+  // Key kept as 'offbeat' so saved projects keep their sound; beats 2 and 4 are a backbeat.
+  offbeat: { label: 'Backbeat (2 & 4)', pat: '~ x ~ x' },
+  upbeat: { label: 'Off-beats', pat: '~ x ~ x ~ x ~ x' },
+  arp: { label: 'Arpeggio up', pat: '0 1 2 3 4 5', arp: true },
   arpud: { label: 'Arpeggio up & down', pat: '0 1 2 3 4 3 2 1', arp: true },
 };
 
